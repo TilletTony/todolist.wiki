@@ -36,6 +36,8 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 
 > **Après optimisation**
 
+![image](https://github.com/user-attachments/assets/2950397b-d45e-4410-a8b6-76b0799113d9)
+
 2. **Route 'task_list'**
 
 > **Avant optimisation**
