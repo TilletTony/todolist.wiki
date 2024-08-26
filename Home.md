@@ -3,5 +3,5 @@
 ## Sommaire
 * [Amélioration du projet](https://github.com/TonyWTillet/todolist/wiki/Am%C3%A9lioration-du-projet)
 * [Contribuer au projet](https://github.com/TonyWTillet/todolist/wiki/Contribuer-au-projet)
-* Documentation
+* [Documentation technique : Authentification](https://github.com/TonyWTillet/todolist/wiki/Documentation-technique-:-Authentification)
 * Audits
