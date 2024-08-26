@@ -30,10 +30,10 @@ Webpack Encore qui est un bundle symfony nous permettant de profiter de la gesti
 Utilisation de Codacy, un outil de qualité de code automatisé qui permet de mesurer, surveiller et améliorer la qualité du code.
 
 ### Implémentation de tests
-1. Implémenter des tests unitaires avec PHPUnit pour les fonctionnalités décrites.
-2. Implémenter des tests fonctionnels avec PHPUnit pour les fonctionnalités décrites.
-3. Prévoir des données de test pour vérifier les différents cas d'utilisation.
-4. Générer et fournir un rapport de couverture de code à la fin du projet.
+1. Tests unitaires avec PHPUnit.
+2. Tests fonctionnels.
+3. Données de test pour vérifier les différents cas d'utilisation.
+4. Rapport de couverture de code.
 
 ## Ajout d'une documentation technique 
 Une documentation technique a été ajoutée au projet pour fournir des directives claires sur plusieurs aspects essentiels. Elle explique en détail quels fichiers doivent être modifiés lors des mises à jour ou des personnalisations, en précisant pourquoi ces changements sont nécessaires pour maintenir la cohérence du système. Le processus d'authentification y est également détaillé, décrivant comment les utilisateurs s'authentifient dans l'application, depuis l'envoi des informations d'identification jusqu'à la validation de l'accès. Enfin, la documentation indique précisément où les utilisateurs sont stockés, en mettant en évidence la structure des données et les mécanismes de gestion des utilisateurs dans le projet.
