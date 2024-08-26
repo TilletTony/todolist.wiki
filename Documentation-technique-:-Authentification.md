@@ -39,13 +39,13 @@ L'authentification sous Symfony 7.1 s'opère de la manière suivante :
 
 4. **Création d'un Token de Sécurité** : Si les identifiants sont corrects, Symfony crée un token de sécurité pour l'utilisateur, ce qui lui permet d'accéder aux ressources protégées.
 
-5. **Redirection** : L'utilisateur est redirigé vers la page d'accueil ou une autre route sécurisée après une connexion réussie.
+5. **Redirection** : L'utilisateur est redirigé vers la page d'accueil après une connexion réussie.
 
 6. **Déconnexion** : Lorsqu'un utilisateur se déconnecte, le token de sécurité est invalidé, et l'utilisateur est redirigé vers une page publique.
 
 ## 3. Stockage des Utilisateurs
 
-Les utilisateurs sont stockés dans la base de données sous forme d'entité `User`. Cette entité est généralement mappée à une table SQL via Doctrine ORM. Chaque utilisateur a des propriétés comme un nom d'utilisateur, un mot de passe (crypté), et un ou plusieurs rôles.
+Les utilisateurs sont stockés dans la base de données sous forme d'entité `User`. Cette entité est généralement mappée à une table SQL via Doctrine ORM. Chaque utilisateur a des propriétés comme un nom d'utilisateur, un mot de passe (crypté), un email, et un ou plusieurs rôles.
 
 - **Base de données** : La table associée à l'entité `User` contient les informations d'identification et de profil des utilisateurs.
 - **Doctrine ORM** : Gère les interactions entre l'application et la base de données, permettant de récupérer, créer, mettre à jour, et supprimer des utilisateurs.
