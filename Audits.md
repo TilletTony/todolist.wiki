@@ -28,45 +28,45 @@ La mise à jour de Symfony 3.3 à 7.1 et de PHP 5.3 à 8.3, combinée à l'ajout
 Pour comparer les performances entre les versions initiale et finale de l'application, j'ai utilisé le profiler de Symfony et l'outil de performance de Google Chrome. J'ai d'abord mesuré les temps de réponse, les requêtes SQL, et la consommation mémoire avec Symfony 3.3 et PHP 5.3, puis répété ces tests après la mise à jour vers Symfony 7.1 et PHP 8.3. Le cache de Symfony a été vidé entre chaque requête pour garantir des résultats précis. Cette approche a permis une évaluation objective des améliorations de performance.
 
 ### Avant / Après - Profiler Symfony
-1. Route 'app_home'
+1. **Route 'app_home'**
 
-Avant optimisation
+> **Avant optimisation**
 
-![image](https://github.com/user-attachments/assets/b7cbefd0-4a8f-4753-910b-ba014fa96068)
+> ![image](https://github.com/user-attachments/assets/b7cbefd0-4a8f-4753-910b-ba014fa96068)
 
-Après optimisation
+> **Après optimisation**
 
-2. Route 'task_list'
+2. **Route 'task_list'**
 
-Avant optimisation
+> **Avant optimisation**
 
-![image2](https://github.com/user-attachments/assets/54ed542d-b84d-48fa-82ce-b3e69cb79b34)
+> ![image2](https://github.com/user-attachments/assets/54ed542d-b84d-48fa-82ce-b3e69cb79b34)
 
-Après optimisation
+> **Après optimisation**
 
 
-3. Route 'task_create'
+3. **Route 'task_create'**
 
-Avant optimisation
+> **Avant optimisation**
 
-![image3](https://github.com/user-attachments/assets/f4e1ef00-84ff-4c8c-8d07-f221abaaafbe)
+> ![image3](https://github.com/user-attachments/assets/f4e1ef00-84ff-4c8c-8d07-f221abaaafbe)
 
-Après optimisation
+> **Après optimisation**
 
-4. Route 'user_create'
+4. **Route 'user_create'**
 
-Avant optimisation
+> **Avant optimisation**
 
-![image4](https://github.com/user-attachments/assets/2c757863-090e-4fc3-89a1-03f803862e88)
+> ![image4](https://github.com/user-attachments/assets/2c757863-090e-4fc3-89a1-03f803862e88)
 
-Après optimisation
+> **Après optimisation**
 
-5. Route 'task_toggle'
+5. **Route 'task_toggle'**
 
-Avant optimisation
+> **Avant optimisation**
 
-![image6](https://github.com/user-attachments/assets/41560834-d5d6-4c61-b3ab-1ae5fb865b95)
+> ![image6](https://github.com/user-attachments/assets/41560834-d5d6-4c61-b3ab-1ae5fb865b95)
 
-Après optimisation
+> **Après optimisation**
 
 #### Chrome Dev Tools
