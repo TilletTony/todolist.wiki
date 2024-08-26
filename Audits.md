@@ -69,4 +69,4 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 
 > **Après optimisation**
 
-#### Chrome Dev Tools
+### Chrome Dev Tools
