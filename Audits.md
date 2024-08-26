@@ -26,7 +26,7 @@ La mise à jour de Symfony 3.3 à 7.1 et de PHP 5.3 à 8.3, combinée à l'ajout
 
 ### Environnements des tests
 Pour comparer les performances entre les versions initiale et finale de l'application, j'ai utilisé le profiler de Symfony et l'outil de performance de Google Chrome. J'ai d'abord mesuré les temps de réponse, les requêtes SQL, et la consommation mémoire avec Symfony 3.3 et PHP 5.3, puis répété ces tests après la mise à jour vers Symfony 7.1 et PHP 8.3. 
-### Avant / Après - Profiler Symfony & Chrome Dev Tools
+### Avant / Après - Profiler Symfony
 1. **Route 'app_home'**
 
 > **Avant optimisation**
