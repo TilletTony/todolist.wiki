@@ -3,7 +3,7 @@
 Des améliorations ont été apportées au projet initial.
 
 ## Corrections d'anomalies
-###. Attacher une tâche à un utilisateur lors de la création
+### Attacher une tâche à un utilisateur lors de la création
 1. Lorsqu'une tâche est créée, elle doit être automatiquement rattachée à l'utilisateur authentifié.
 2. Les tâches déjà créées doivent être rattachées à un utilisateur "anonyme".
 3. L'auteur d'une tâche ne peut pas être modifié lors de la modification de la tâche.
