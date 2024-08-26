@@ -1,6 +1,5 @@
 # Bienvenues sur le wiki ToDo & Co!
-![image](https://github.com/user-attachments/assets/7f7da7dd-b12d-4ef0-9a9f-62e7cf7e4029)
-
+![image](https://github.com/user-attachments/assets/66e62f19-6a3a-47f3-8102-f7d9d09a11a8)
 ## Sommaire
 * Amélioration du projet
 * Contribuer au projet
