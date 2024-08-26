@@ -46,6 +46,7 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 
 > **Après optimisation**
 
+![image](https://github.com/user-attachments/assets/23ef7546-b182-4498-b2a0-7cc4e6ac2b4e)
 
 3. **Route 'task_create'**
 
@@ -55,6 +56,8 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 
 > **Après optimisation**
 
+![image](https://github.com/user-attachments/assets/c864db40-cb85-4418-a7dc-669a9d5a65b9)
+
 4. **Route 'user_create'**
 
 > **Avant optimisation**
@@ -62,6 +65,8 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 > ![image4](https://github.com/user-attachments/assets/2c757863-090e-4fc3-89a1-03f803862e88)
 
 > **Après optimisation**
+
+![image](https://github.com/user-attachments/assets/813c0b74-2c03-4545-80c0-dda96179f50f)
 
 5. **Route 'task_toggle'**
 
@@ -71,3 +76,4 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 
 > **Après optimisation**
 
+![image](https://github.com/user-attachments/assets/0ce70f3a-f95a-44aa-be5d-04f7e561c362)
