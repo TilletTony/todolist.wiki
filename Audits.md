@@ -7,8 +7,8 @@ Plusieurs outils ont été utilisés pour tester la qualité du code. Nous allon
 Au début du projet, le score de maintenabilité était faible avec un D sur Code Climate, et un C sur Codacy, indiquant plusieurs problèmes de qualité du code. Grâce à des efforts constants d'optimisation, de refactorisation, et de mise en place de bonnes pratiques, ces scores ont été progressivement améliorés. À la fin du projet, nous avons atteint un score de A sur Code Climate et un score de A sur Codacy, reflétant une excellente qualité de code et une maintenabilité optimale.
 
 Avant : 
-![image](https://prod-files-secure.s3.us-west-2.amazonaws.com/82355e30-fe4b-490e-9b29-ef6d8adb98c1/b076600d-ef79-46c8-baff-8bb75f755e91/Untitled.png)
-![image](https://prod-files-secure.s3.us-west-2.amazonaws.com/82355e30-fe4b-490e-9b29-ef6d8adb98c1/6b381cc6-ae83-4cc6-8f42-a70aaa20a070/Untitled.png)
+![Untitled](https://github.com/user-attachments/assets/9f078295-411c-4669-adb6-f456b5e87bcf)
+![cscscs](https://github.com/user-attachments/assets/455b2416-2cb6-4e6d-87d0-abbc08c0a396)
 
 Après : 
 ![image](https://github.com/user-attachments/assets/b016c7d2-320a-42c0-bda0-e99318dc5aa3)
@@ -27,7 +27,7 @@ La mise à jour de Symfony 3.3 à 7.1 et de PHP 5.3 à 8.3, combinée à l'ajout
 ### Environnements des tests
 Pour comparer les performances entre les versions initiale et finale de l'application, j'ai utilisé le profiler de Symfony et l'outil de performance de Google Chrome. J'ai d'abord mesuré les temps de réponse, les requêtes SQL, et la consommation mémoire avec Symfony 3.3 et PHP 5.3, puis répété ces tests après la mise à jour vers Symfony 7.1 et PHP 8.3. Le cache de Symfony a été vidé entre chaque requête pour garantir des résultats précis. Cette approche a permis une évaluation objective des améliorations de performance.
 
-### Avant 
+### Avant / Après
 
 #### Profiler Symfony
 
