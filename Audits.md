@@ -29,6 +29,7 @@ Pour comparer les performances entre les versions initiale et finale de l'applic
 
 ### Avant / Après - Profiler Symfony
 1. Route 'app_home'
+
 Avant optimisation
 
 ![image](https://github.com/user-attachments/assets/b7cbefd0-4a8f-4753-910b-ba014fa96068)
@@ -36,6 +37,7 @@ Avant optimisation
 Après optimisation
 
 2. Route 'task_list'
+
 Avant optimisation
 
 ![image2](https://github.com/user-attachments/assets/54ed542d-b84d-48fa-82ce-b3e69cb79b34)
@@ -44,6 +46,7 @@ Après optimisation
 
 
 3. Route 'task_create'
+
 Avant optimisation
 
 ![image3](https://github.com/user-attachments/assets/f4e1ef00-84ff-4c8c-8d07-f221abaaafbe)
@@ -51,6 +54,7 @@ Avant optimisation
 Après optimisation
 
 4. Route 'user_create'
+
 Avant optimisation
 
 ![image4](https://github.com/user-attachments/assets/2c757863-090e-4fc3-89a1-03f803862e88)
@@ -58,6 +62,7 @@ Avant optimisation
 Après optimisation
 
 5. Route 'task_toggle'
+
 Avant optimisation
 
 ![image6](https://github.com/user-attachments/assets/41560834-d5d6-4c61-b3ab-1ae5fb865b95)
