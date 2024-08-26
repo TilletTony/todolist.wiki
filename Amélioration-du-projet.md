@@ -28,6 +28,7 @@ Webpack Encore qui est un bundle symfony nous permettant de profiter de la gesti
 
 ### Audit de qualité et maintenabilité du code
 Utilisation de Codacy, un outil de qualité de code automatisé qui permet de mesurer, surveiller et améliorer la qualité du code.
+Utilisation de Code Climate, un outil de qualité de code automatisé qui permet de mesurer la maintenabilité du code.
 
 ### Implémentation de tests
 1. Tests unitaires avec PHPUnit.
